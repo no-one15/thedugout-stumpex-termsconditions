@@ -1,0 +1,1 @@
+# thedugout-stumpex-termsconditions
